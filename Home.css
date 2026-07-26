@@ -1,0 +1,272 @@
+body{
+    background-color:rgb(255, 255, 255) ;
+    margin: 0;
+}
+/* nevbaar */
+.nevbaar{
+    display: flex;
+    justify-content: space-around;
+    background-color:  rgb(235, 239, 241);
+    height: 90px;
+}
+/* logo */
+.logo{
+    height:90px;
+    width:100px;
+   }
+.logo img{
+    width: 100%;
+    height:100%; 
+    border-radius: 50%;
+}
+/* Rightside */
+.Rightside{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right:100px;
+}
+.Rightside a{
+    color:rgb(109, 106, 106) ;
+    font-size:28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Rightside a:hover{
+    color: rgb(138, 133, 133);
+    text-decoration:underline;
+}
+
+/* Herosection */
+.HeroSection{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+/* name */
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #1559ec 0%, #7c3aed 50%, #ec4899 100%);
+    width: 250px;
+    height: 40px;
+    border-radius: 50px;
+    font-size: 25px;
+    color: white;
+}
+
+/* Heading */
+.Heading{
+    display: flex;
+    justify-content: center;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-size:25px;
+}
+.heading h1{
+    background: linear-gradient(90deg, #043aad 0%, #7c3aed 50%, #f12f90 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+}
+
+/* description */
+.description{
+    display: flex;
+    justify-content: center;
+    font-size:25px;
+    color: rgb(128, 123, 123);
+    text-align: center;
+    
+}
+.description p{
+    margin-top: 0px;
+    margin-bottom:50px;
+}
+
+/* buttons */
+.button{
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+}
+/* Project */
+.Project{
+    font-size:25px;
+    border-radius:10%;
+    width: 150px;
+    height:40px;
+    border: 1px solid lightgray;
+    background-color:rgb(19, 19, 212);
+    color: white;
+}
+/* About */
+.About{
+    font-size:25px;
+    border-radius:10%;
+    width: 150px;
+    height: 40px;
+    border: 1px solid lightgray;
+    color: white;
+    background-color: black;
+
+}
+
+/* image */
+.image{
+    display: flex;
+    justify-content: center;
+}
+.image img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius:5%;
+    margin: 10px ;
+    background: linear-gradient(90deg, #0e55ee 0%, #7c3aed 50%, #f12f90 100%);
+}
+
+ /* skill and project*/
+ .skill-project{
+    display:flex ;
+    justify-content:space-between;
+    gap: 50px;
+    background-color: rgb(235, 239, 241); 
+}
+/* skill */
+ .skill h1{
+    font-size:35px;
+    text-decoration: underline;
+    color: #0648d6;
+    padding-left:70px;
+ }
+ .skill h3{
+    padding-top:10px;
+    font-size:25px;
+    color: rgb(121, 115, 115);
+    padding-left:70px ;
+ }
+ /* project */
+ .project h1{
+    display: flex;
+    justify-content: center;
+    font-size:35px;
+    text-decoration: underline;
+    color: #0648d6;
+}
+/* task */
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    width:100%;
+    max-width: 900px;
+    height:auto;
+    background-color: rgb(223, 227, 228);
+}
+.task{
+    display: flex;
+    width: 100%;
+
+}
+.task img{
+    width: 100%;
+    border-radius:10px;
+}
+
+ /* footer */
+ .footer{
+    display: flex;
+    justify-content: space-between;
+    background-color:  rgb(235, 239, 241);
+    height: 80px;
+ }
+ .copy{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    padding-left: 30px;
+    color: rgb(128, 123, 123);
+ }
+
+
+@media (max-width:768px){
+
+.nevbaar{
+    flex-direction:row;
+    height:auto;
+    padding:20px 0;
+}
+.Rightside{
+    padding-right:0;
+    flex-direction:row;
+    gap:15px;
+}
+
+.Rightside a{
+    font-size:16px;
+}
+
+.HeroSection{
+    display: flex;
+    flex-direction:column;
+    margin-top:40px;
+    padding:20px 100px;
+}
+
+ .heading h1{
+    font-size:35px;
+    text-align:center;
+}
+
+.description{
+    font-size:18px;
+    padding:0 15px;
+}
+.button{
+    flex-direction:column;
+    align-items:center;
+}
+
+.Project,
+.About{
+    width:200px;
+}
+.image{
+        padding: 10px;
+}
+
+.skill-project{
+    flex-direction:column;
+}
+
+.skill h1,
+.skill h3{
+    padding-left:20px;
+}
+.form{
+    width:95%;
+    padding:15px;
+}
+
+.footer{
+    flex-direction:row;
+    height:auto;
+    text-align:center;
+    padding:15px;
+}
+.copy{
+    padding-left:0;
+}
+}
+
+
+
+

@@ -1,0 +1,245 @@
+body{
+    background-color:rgb(255, 255, 255) ;
+    margin: 0;
+}
+/* nevbaar */
+.nevbaar{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(235, 239, 241);
+    height: 90px;
+}
+/* logo */
+.logo{
+   height:90px;
+   width:100px;
+   }
+.logo img{
+    width: 100%;
+    height:100%; 
+    border-radius: 50%;
+}
+/* Rightside */
+.Rightside{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right:100px;
+}
+.Rightside a{
+    color:rgb(109, 106, 106) ;
+    font-size:28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Rightside a:hover{
+    color: rgb(138, 133, 133);
+    text-decoration:underline;
+}
+/* heading */
+.contact{
+  display: flex;  
+  justify-content: center;
+  font-size:27px;
+  color: rgb(1, 1, 99, 0.836);
+ 
+}
+.contact h1{
+ margin-top: 0;
+}
+
+/* parent */ 
+.parent{
+    display: flex;
+    justify-content: center;
+}
+.container{
+    display: flex;
+     justify-content:center;
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.267);
+     width:1290px;
+     border-radius: 10px;
+     padding: 30px;
+     background-color: white;
+}
+.SubHeading{
+    display: flex;
+    justify-content: stat;
+    padding-left: 30px;
+    color:  rgba(2, 2, 116, 0.836);
+    
+}
+.SubHeading h3{
+    margin-top: 0;
+    font-size:30px;
+    text-decoration:underline;
+}
+
+/* form */
+.form{
+    display: flex;
+    justify-content: center;
+}
+.part{
+    display: flex;
+    gap: 20px;
+}
+
+/* label */
+.form label{
+    font-size:20px;
+    border-radius: 8px;
+    padding: 8px;
+    outline: none;
+}
+/* input */
+.form input{
+    height:23px;
+    width: 230px;
+    margin-bottom:10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px;
+    outline: none;
+}
+
+/* placeholder */
+.form ::placeholder{
+    font-size: 15px;
+}
+
+ /* textarea */
+.form textarea{
+    width:500px;
+    height:50px ;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px;
+    outline: none;
+}
+
+   .form input:focus,
+   .form select:focus,
+  .form textarea:focus{
+   border: 2px solid rgba(2, 2, 116, 0.836);
+}
+
+/* sunmit button */
+#submit{
+    width: 150px;
+    height: 40px;
+    background-color: rgba(2, 2, 136, 0.836);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#submit:hover{
+    background-color: rgba(0, 0, 214, 0.836);
+}
+
+ /* footer */
+ .footer{
+    display: flex;
+    justify-content: space-between;
+    background-color:  rgb(235, 239, 241);
+    height: 80px;
+ }
+ .copy{
+    display: flex;
+    align-items: center;
+   font-size: 15px;
+   padding-left: 30px;
+   color: rgb(128, 123, 123);
+ }
+ @media (max-width:768px){
+
+/* Navbar */
+.nevbaar{
+    flex-direction:row;
+    height: auto;
+    padding: 15px;
+}
+
+.Rightside{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-right: 0;
+}
+
+.Rightside a{
+    font-size: 16px;
+}
+
+/* Contact Heading */
+.contact h1{
+    font-size: 35px;
+    text-align: center;
+}
+
+/* Icons + Image */
+.leftside{
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.hyperlink{
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.icon-box{
+    justify-content: center;
+}
+
+.image{
+    width: 100%;
+    justify-content: center;
+}
+
+.image img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+/* Form */
+.container{
+    width: 90%;
+    padding: 20px;
+}
+
+.part{
+    flex-direction: column;
+    gap: 0;
+}
+
+.form input,
+.form textarea,
+#submit{
+    width: 100%;
+    max-width: 300px;
+}
+
+.form textarea{
+    height: 100px;
+}
+
+/* Footer */
+.footer{
+    flex-direction:row;
+    align-items: center;
+    height: auto;
+    padding: 15px;
+}
+
+.copy{
+    padding-left: 0;
+}
+
+}
